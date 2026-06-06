@@ -1,0 +1,12 @@
+mcp
+pdf2image
+ollama
+deep-translator
+pandas
+sentence-transformers
+faiss-cpu
+rapidfuzz
+psycopg2-binary
+python-dotenv
+pyarrow
+numpy
